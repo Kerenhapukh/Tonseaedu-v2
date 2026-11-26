@@ -53,7 +53,7 @@ export default function AdminDashboard() {
   const router = useRouter();
   const { data: session, status } = useSession();
   const ready = status === "authenticated" && session?.user?.role === "admin";
-  const name = session?.user?.namaLengkap ?? session?.user?.username ?? "Admin";
+  const name = session?.user?.username ?? "Admin";
 
   useEffect(() => {
     if (status === "loading") return;
